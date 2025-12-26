@@ -70,7 +70,7 @@ The OpenNutriTracker project was inspired by the need for a simple and effective
 The food database used in OpenNutriTracker is powered by [Open Food Facts](https://world.openfoodfacts.org/) and [Food Data Central](https://fdc.nal.usda.gov/).
 
 ## License
-This project is licensed under the GNU General Public License v3.0 License. See the [LICENSE](LICENSE) file for more information.
+This project is licensed under the GNU General Public License v3.0 License. See the [LICENSE](LICENSE) file for more information. Dummy commit 
 
 ## Contact
 For questions, suggestions, or collaborations, feel free to contact the project maintainer:
